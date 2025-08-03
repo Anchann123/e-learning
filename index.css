@@ -1,0 +1,219 @@
+@import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css);
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+main {
+  margin: 0 40px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+.btn {
+  width: 100px;
+  height: 25px;
+  background-color: red;
+  border-radius: 17px;
+  margin: 10px;
+  color: white;
+  border: none;
+}
+/* Header */
+.container {
+  width: 100%;
+  height: 70px;
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: sticky;
+  /* position: fixed; */
+  top: 0;
+  z-index: 1;
+}
+.logo img {
+  height: 190px;
+}
+.list {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}
+.hero img {
+  float: right;
+}
+.hero_contain {
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  h3 {
+    font-size: 35px;
+    color: red;
+  }
+  p {
+    font-size: 20px;
+  }
+  input {
+    width: 400px;
+    margin-top: 20px;
+    padding: 15px 5px;
+    border-radius: 13px;
+    border: 2px solid blue;
+    font-size: 20px;
+  }
+}
+/* Body */
+
+.img {
+  width: 40%;
+  height: 100%;
+  align-items: right;
+}
+.title {
+  line-height: 40px;
+  margin-top: 20px;
+  text-align: center;
+  clear: right;
+}
+.title h2 {
+  text-transform: capitalize;
+  font-size: 50px;
+  color: blue;
+}
+.Card_container {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+/* Contain  part*/
+.cotainer1 {
+  /* flex-basis: calc((100% \4)-40px); */
+  width: 22%;
+  flex-grow: 1;
+  background-color: blanchedalmond;
+  border-radius: 5px;
+  position: relative;
+}
+.cotainer1 .fa-bookmark {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: blue;
+}
+.cotainer1 img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+.lable,
+.card_foot {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.lable small {
+  background-color: rgba(82, 66, 144, 0.278);
+  padding: 4px;
+  border-radius: 3px;
+}
+.lable i {
+  color: red;
+}
+.labl {
+  margin-bottom: 10px;
+}
+.card_foot .fa-clock {
+  color: blue;
+}
+.card_foot .fa-calendar-days {
+  color: blue;
+}
+.star_ratting {
+  color: rgb(230, 177, 17);
+}
+.card_foot {
+  width: 100%;
+  line-height: 23px;
+}
+.bot {
+  width: 100%;
+  position: relative;
+}
+.bot .fa-rocketchat {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
+
+/* Userfeedback */
+.F_tittle {
+  margin-top: 20px;
+  text-align: center;
+  color: blue;
+}
+.F_Cards {
+  background-color: rgb(199, 229, 248);
+  /* width: 50%; */
+  border-radius: 10px;
+  color: white;
+}
+.F_header {
+  display: flex;
+  justify-content: space-between;
+  i {
+    padding: 35px;
+  }
+  .profile {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 100%;
+  }
+  .fa-plus{
+    padding: 10px;
+    /* border: 1px; */
+    /* border-radius: 100% ; */
+    color: blue;
+    /* border: 2px  blue solid; */
+    /* border-radius: 100%; */
+  }
+  time{
+    font-size: 12px;
+    color: blue;
+  }
+  p{
+    color: blue;
+  }
+}
+hr{
+  color: blue;
+}
+
+.F_container {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(3, auto);
+  gap: 15px;
+}
+.F_Cards{
+  p{
+    color: blue;
+  }
+}
+.card12,.card34,.card56 {
+  grid-column: span 4;
+}
+
